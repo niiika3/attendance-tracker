@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Учёт посещаемости группы 3419/2</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrapper">
+
+    <h1>Учёт посещаемости группы 3419/2</h1>
+    <p class="info">Куратор: Белкин Д.И. | Специальность 09.02.07</p>
+
+    <div class="block">
+        <h2>Дата занятия</h2>
+        <input type="date" id="lessonDate" onchange="loadDay()">
+    </div>
+
+    <div class="block">
+        <h2>Посещаемость</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>№</th>
+                    <th>ФИО студента</th>
+                    <th>Статус</th>
+                </tr>
+            </thead>
+            <tbody id="studentsBody"></tbody>
+        </table>
+    </div>
+
+    <div class="block">
+        <button onclick="showReport()">Сформировать отчёт</button>
+        <button onclick="clearAll()" class="clear">Очиститт данные</button>
+    </div>
+
+    <div class="block" id="reportBlock" style="display:none;">
+        <h2>Отчёт по группе</h2>
+        <div id="reportContent"></div>
+        <button onclick="window.print()">Распечатать</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
